@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bashir Ahmad - Professional Truck Driver</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <i class="fas fa-truck"></i> <span data-i18n="nav_logo">Bashir Ahmad</span>
+            </a>
+            <!-- Language Toggle -->
+            <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+                <span class="lang-toggle-flag" id="langFlag">🇸🇦</span>
+                <span class="lang-toggle-label" id="langLabel">عربي</span>
+            </button>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active" data-i18n="nav_home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav_about">About</a></li>
+                <li><a href="#trips" class="nav-link" data-i18n="nav_routes">Routes</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+                <li><a href="#documents" class="nav-link" data-i18n="nav_documents">Documents</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-content">
+            <!-- Driver Profile Image -->
+            <div class="hero-avatar">
+                <div class="hero-avatar-ring">
+                    <img src="images/bashir-ahmad.png" alt="Bashir Ahmad">
+                </div>
+                <div class="hero-avatar-status">
+                    <i class="fas fa-check"></i>
+                </div>
+            </div>
+            <div class="hero-badge">
+                <i class="fas fa-truck-moving"></i> <span data-i18n="hero_badge">Professional Driver</span>
+            </div>
+            <h1 class="hero-title" data-i18n="hero_title">Bashir Ahmad</h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">Experienced &amp; Licensed Truck Driver</p>
+            <p class="hero-description" data-i18n="hero_description">Dedicated professional truck driver with expertise in long-haul transportation across UAE, Saudi Arabia, and the Middle East region. Committed to safety, punctuality, and reliable cargo delivery.</p>
+            <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary"><i class="fas fa-phone"></i> <span data-i18n="hero_btn_contact">Contact Me</span></a>
+                <a href="#documents" class="btn btn-outline"><i class="fas fa-folder-open"></i> <span data-i18n="hero_btn_docs">My Documents</span></a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <a href="#about"><i class="fas fa-chevron-down"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="about_tag">About Me</span>
+                <h2 class="section-title" data-i18n="about_title">Professional Truck Driver</h2>
+                <p class="section-subtitle" data-i18n="about_subtitle">Reliable, experienced, and safety-focused</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3 data-i18n="about_card1_title">Long-Haul Expert</h3>
+                    <p data-i18n="about_card1_text">Experienced in long-distance transportation and cargo delivery across the Middle East region.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-i18n="about_card2_title">Safety First</h3>
+                    <p data-i18n="about_card2_text">Committed to the highest safety standards. Clean driving record with focus on secure cargo handling.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 data-i18n="about_card3_title">Always On Time</h3>
+                    <p data-i18n="about_card3_text">Punctual and dependable delivery schedule. Your cargo reaches its destination when promised.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">
+                        <i class="fas fa-globe-asia"></i>
+                    </div>
+                    <h3 data-i18n="about_card4_title">Multi-Region</h3>
+                    <p data-i18n="about_card4_text">Licensed and experienced driving across UAE, Saudi Arabia, Jordan, and Pakistan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trips / Routes Section -->
+    <section class="trips" id="trips">
+        <div class="trips-bg-effects">
+            <div class="trips-grid-lines"></div>
+            <div class="trips-glow trips-glow-1"></div>
+            <div class="trips-glow trips-glow-2"></div>
+        </div>
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag light"><i class="fas fa-route"></i> <span data-i18n="trips_tag">My Routes</span></span>
+                <h2 class="section-title light" data-i18n="trips_title">Routes Covered</h2>
+                <p class="section-subtitle light" data-i18n="trips_subtitle">Delivering cargo across the Middle East &mdash; and bringing loads back</p>
+            </div>
+
+            <!-- Stats Bar -->
+            <!-- <div class="trips-stats display-none">
+                <div class="trips-stat">
+                    <span class="trips-stat-number" data-count="500">0</span><span class="trips-stat-plus">+</span>
+                    <span class="trips-stat-label">Trips Done</span>
+                </div>
+                <div class="trips-stat-divider"></div>
+                <div class="trips-stat">
+                    <span class="trips-stat-number" data-count="150">0</span><span class="trips-stat-plus">K</span>
+                    <span class="trips-stat-label">KM Driven</span>
+                </div>
+                <div class="trips-stat-divider"></div>
+                <div class="trips-stat">
+                    <span class="trips-stat-number" data-count="6">0</span><span class="trips-stat-plus">+</span>
+                    <span class="trips-stat-label">Countries</span>
+                </div>
+                <div class="trips-stat-divider"></div>
+                <div class="trips-stat">
+                    <span class="trips-stat-number" data-count="0">0</span>
+                    <span class="trips-stat-label">Accidents</span>
+                </div>
+            </div> -->
+
+            <!-- SVG Animated Map -->
+            <div class="trips-map-wrapper">
+                <div class="trips-map">
+                    <svg viewBox="0 0 800 480" class="trips-map-svg" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- Glow filter -->
+                            <filter id="glow">
+                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                            <filter id="glowStrong">
+                                <feGaussianBlur stdDeviation="6" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                            <!-- Animated dot along path -->
+                            <radialGradient id="dotGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#f59e0b" stop-opacity="1"/>
+                                <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+                            </radialGradient>
+                        </defs>
+
+                        <!-- Simplified country shapes (subtle fills) -->
+                        <!-- Syria -->
+                        <path d="M200,60 L280,55 L290,75 L295,120 L240,130 L200,115 Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                        <!-- Jordan -->
+                        <path d="M240,130 L295,120 L310,160 L290,200 L260,210 L230,180 L235,150 Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                        <!-- Iraq -->
+                        <path d="M295,120 L370,80 L420,100 L430,170 L380,200 L310,160 Z" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                        <!-- Kuwait -->
+                        <path d="M430,170 L455,165 L460,190 L440,200 L430,190 Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                        <!-- Saudi Arabia -->
+                        <path d="M260,210 L290,200 L380,200 L440,200 L480,220 L560,280 L580,340 L560,380 L480,420 L380,430 L300,390 L250,330 L230,270 Z" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                        <!-- UAE -->
+                        <path d="M560,280 L610,270 L640,290 L650,320 L630,340 L580,340 Z" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.25)" stroke-width="1.5"/>
+                        <!-- Oman -->
+                        <path d="M630,340 L660,320 L680,350 L670,400 L640,430 L580,420 L560,380 L580,340 Z" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+                        <!-- Route lines: UAE to countries (outbound - amber dashed) -->
+                        <!-- UAE → Saudi Arabia (Riyadh) -->
+                        <path d="M600,310 Q520,240 400,290" fill="none" stroke="rgba(245,158,11,0.15)" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M600,310 Q520,240 400,290" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="8,6" stroke-linecap="round" class="route-line" filter="url(#glow)"/>
+
+                        <!-- UAE → Jordan (Amman) -->
+                        <path d="M600,310 Q430,140 270,170" fill="none" stroke="rgba(59,130,246,0.12)" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M600,310 Q430,140 270,170" fill="none" stroke="#3b82f6" stroke-width="2" stroke-dasharray="8,6" stroke-linecap="round" class="route-line route-delay-1" filter="url(#glow)"/>
+
+                        <!-- UAE → Syria (Damascus) -->
+                        <path d="M600,310 Q450,100 250,95" fill="none" stroke="rgba(168,85,247,0.12)" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M600,310 Q450,100 250,95" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="8,6" stroke-linecap="round" class="route-line route-delay-2" filter="url(#glow)"/>
+
+                        <!-- UAE → Kuwait -->
+                        <path d="M600,310 Q540,230 448,185" fill="none" stroke="rgba(16,185,129,0.12)" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M600,310 Q540,230 448,185" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="8,6" stroke-linecap="round" class="route-line route-delay-3" filter="url(#glow)"/>
+
+                        <!-- UAE → Oman (Muscat) -->
+                        <path d="M620,330 Q660,350 660,380" fill="none" stroke="rgba(236,72,153,0.12)" stroke-width="8" stroke-linecap="round"/>
+                        <path d="M620,330 Q660,350 660,380" fill="none" stroke="#ec4899" stroke-width="2" stroke-dasharray="8,6" stroke-linecap="round" class="route-line route-delay-4" filter="url(#glow)"/>
+
+                        <!-- Return route lines (dotted, slightly offset, lighter) -->
+                        <!-- Saudi → UAE -->
+                        <path d="M400,300 Q530,280 600,320" fill="none" stroke="rgba(245,158,11,0.4)" stroke-width="1.5" stroke-dasharray="3,5" stroke-linecap="round" class="route-line route-delay-5"/>
+                        <!-- Jordan → UAE -->
+                        <path d="M275,180 Q440,170 595,320" fill="none" stroke="rgba(59,130,246,0.4)" stroke-width="1.5" stroke-dasharray="3,5" stroke-linecap="round" class="route-line route-delay-3"/>
+                        <!-- Syria → UAE -->
+                        <path d="M255,105 Q460,130 595,315" fill="none" stroke="rgba(168,85,247,0.4)" stroke-width="1.5" stroke-dasharray="3,5" stroke-linecap="round" class="route-line route-delay-1"/>
+
+                        <!-- City dots (glowing) -->
+                        <!-- Dubai/UAE (home base - largest) -->
+                        <circle cx="600" cy="310" r="14" fill="rgba(245,158,11,0.15)" class="route-dot" filter="url(#glowStrong)"/>
+                        <circle cx="600" cy="310" r="7" fill="#f59e0b" filter="url(#glow)" class="city-pulse"/>
+                        <circle cx="600" cy="310" r="3" fill="#fff"/>
+
+                        <!-- Riyadh -->
+                        <circle cx="400" cy="290" r="10" fill="rgba(245,158,11,0.1)" filter="url(#glow)"/>
+                        <circle cx="400" cy="290" r="5" fill="#f59e0b" filter="url(#glow)"/>
+                        <circle cx="400" cy="290" r="2" fill="#fff"/>
+
+                        <!-- Amman -->
+                        <circle cx="270" cy="170" r="10" fill="rgba(59,130,246,0.1)" filter="url(#glow)"/>
+                        <circle cx="270" cy="170" r="5" fill="#3b82f6" filter="url(#glow)"/>
+                        <circle cx="270" cy="170" r="2" fill="#fff"/>
+
+                        <!-- Damascus -->
+                        <circle cx="250" cy="95" r="10" fill="rgba(168,85,247,0.1)" filter="url(#glow)"/>
+                        <circle cx="250" cy="95" r="5" fill="#a855f7" filter="url(#glow)"/>
+                        <circle cx="250" cy="95" r="2" fill="#fff"/>
+
+                        <!-- Kuwait City -->
+                        <circle cx="448" cy="185" r="10" fill="rgba(16,185,129,0.1)" filter="url(#glow)"/>
+                        <circle cx="448" cy="185" r="5" fill="#10b981" filter="url(#glow)"/>
+                        <circle cx="448" cy="185" r="2" fill="#fff"/>
+
+                        <!-- Muscat -->
+                        <circle cx="660" cy="380" r="10" fill="rgba(236,72,153,0.1)" filter="url(#glow)"/>
+                        <circle cx="660" cy="380" r="5" fill="#ec4899" filter="url(#glow)"/>
+                        <circle cx="660" cy="380" r="2" fill="#fff"/>
+
+                        <!-- City labels -->
+                        <text x="600" y="295" text-anchor="middle" fill="#f59e0b" font-size="11" font-weight="700" font-family="Inter, sans-serif" filter="url(#glow)" data-i18n="map_uae">UAE</text>
+                        <text x="600" y="340" text-anchor="middle" fill="rgba(245,158,11,0.5)" font-size="8" font-weight="500" font-family="Inter, sans-serif" data-i18n="map_home_base">HOME BASE</text>
+
+                        <text x="400" y="275" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="10" font-weight="600" font-family="Inter, sans-serif" data-i18n="map_saudi">Saudi Arabia</text>
+                        <text x="270" y="158" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="10" font-weight="600" font-family="Inter, sans-serif" data-i18n="map_jordan">Jordan</text>
+                        <text x="250" y="83" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="10" font-weight="600" font-family="Inter, sans-serif" data-i18n="map_syria">Syria</text>
+                        <text x="448" y="173" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="10" font-weight="600" font-family="Inter, sans-serif" data-i18n="map_kuwait">Kuwait</text>
+                        <text x="660" y="400" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-size="10" font-weight="600" font-family="Inter, sans-serif" data-i18n="map_oman">Oman</text>
+
+                        <!-- Animated truck icons moving along paths -->
+                        <!-- Truck to Riyadh -->
+                        <g>
+                            <circle r="4" fill="#f59e0b" filter="url(#glow)">
+                                <animateMotion dur="4s" repeatCount="indefinite" rotate="auto">
+                                    <mpath href="#routeSaudi"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+                        <!-- Truck to Jordan -->
+                        <g>
+                            <circle r="4" fill="#3b82f6" filter="url(#glow)">
+                                <animateMotion dur="5s" repeatCount="indefinite" rotate="auto">
+                                    <mpath href="#routeJordan"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+                        <!-- Truck to Syria -->
+                        <g>
+                            <circle r="4" fill="#a855f7" filter="url(#glow)">
+                                <animateMotion dur="6s" repeatCount="indefinite" rotate="auto">
+                                    <mpath href="#routeSyria"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+                        <!-- Truck to Kuwait -->
+                        <g>
+                            <circle r="4" fill="#10b981" filter="url(#glow)">
+                                <animateMotion dur="3.5s" repeatCount="indefinite" rotate="auto">
+                                    <mpath href="#routeKuwait"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+
+                        <!-- Hidden paths for animateMotion -->
+                        <path id="routeSaudi" d="M600,310 Q520,240 400,290" fill="none" stroke="none"/>
+                        <path id="routeJordan" d="M600,310 Q430,140 270,170" fill="none" stroke="none"/>
+                        <path id="routeSyria" d="M600,310 Q450,100 250,95" fill="none" stroke="none"/>
+                        <path id="routeKuwait" d="M600,310 Q540,230 448,185" fill="none" stroke="none"/>
+
+                        <!-- Return trip animated dots -->
+                        <g>
+                            <circle r="3" fill="#f59e0b" opacity="0.7">
+                                <animateMotion dur="4s" repeatCount="indefinite" rotate="auto" begin="2s">
+                                    <mpath href="#returnSaudi"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+                        <g>
+                            <circle r="3" fill="#3b82f6" opacity="0.7">
+                                <animateMotion dur="5s" repeatCount="indefinite" rotate="auto" begin="2.5s">
+                                    <mpath href="#returnJordan"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+                        <g>
+                            <circle r="3" fill="#a855f7" opacity="0.7">
+                                <animateMotion dur="6s" repeatCount="indefinite" rotate="auto" begin="3s">
+                                    <mpath href="#returnSyria"/>
+                                </animateMotion>
+                            </circle>
+                        </g>
+
+                        <!-- Hidden return paths -->
+                        <path id="returnSaudi" d="M400,300 Q530,280 600,320" fill="none" stroke="none"/>
+                        <path id="returnJordan" d="M275,180 Q440,170 595,320" fill="none" stroke="none"/>
+                        <path id="returnSyria" d="M255,105 Q460,130 595,315" fill="none" stroke="none"/>
+
+                        <!-- Dubai pulsing ring -->
+                        <circle cx="600" cy="310" r="7" fill="none" stroke="#f59e0b" stroke-width="1.5" opacity="0">
+                            <animate attributeName="r" from="7" to="25" dur="2s" repeatCount="indefinite"/>
+                            <animate attributeName="opacity" from="0.6" to="0" dur="2s" repeatCount="indefinite"/>
+                        </circle>
+                    </svg>
+                </div>
+                <!-- Map Legend -->
+                <div class="trips-map-legend">
+                    <div class="legend-item">
+                        <span class="legend-line" style="background: #f59e0b;"></span>
+                        <span data-i18n="legend_outbound">Outbound (UAE → Destination)</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-line legend-line-dashed" style="background: repeating-linear-gradient(90deg, rgba(255,255,255,0.5) 0 3px, transparent 3px 8px);"></span>
+                        <span data-i18n="legend_return">Return Load (Destination → UAE)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="contact_tag">Get In Touch</span>
+                <h2 class="section-title" data-i18n="contact_title">Contact Me</h2>
+                <p class="section-subtitle" data-i18n="contact_subtitle">Available across multiple countries</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-card-flag">
+                        <img src="https://flagcdn.com/w80/ae.png" alt="UAE Flag">
+                    </div>
+                    <h3 data-i18n="contact_uae">UAE</h3>
+                    <p class="contact-country" data-i18n="contact_uae_full">United Arab Emirates</p>
+                    <a href="tel:+971589479267" class="contact-phone">
+                        <i class="fas fa-phone"></i> +971 58 947 9267
+                    </a>
+                </div>
+                <div class="contact-card featured">
+                    <div class="contact-card-flag">
+                        <img src="https://flagcdn.com/w80/sa.png" alt="Saudi Arabia Flag">
+                    </div>
+                    <h3 data-i18n="contact_ksa">Saudi Arabia</h3>
+                    <p class="contact-country" data-i18n="contact_ksa_full">Kingdom of Saudi Arabia</p>
+                    <a href="tel:+966582914073" class="contact-phone">
+                        <i class="fas fa-phone"></i> +966 58 291 4073
+                    </a>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-card-flag">
+                        <img src="https://flagcdn.com/w80/jo.png" alt="Jordan Flag">
+                    </div>
+                    <h3 data-i18n="contact_jordan">Jordan</h3>
+                    <p class="contact-country" data-i18n="contact_jordan_full">Hashemite Kingdom of Jordan</p>
+                    <a href="tel:+962780159375" class="contact-phone">
+                        <i class="fas fa-phone"></i> +962 78 015 937
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Documents Section -->
+    <section class="section documents" id="documents">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-i18n="docs_tag">Verification</span>
+                <h2 class="section-title" data-i18n="docs_title">My Documents</h2>
+                <p class="section-subtitle" data-i18n="docs_subtitle">All official documents for verification</p>
+            </div>
+
+            <!-- Driving License -->
+            <div class="doc-group">
+                <div class="doc-group-header">
+                    <div class="doc-group-icon"><i class="fas fa-id-card"></i></div>
+                    <h3 data-i18n="doc_driving_license">Driving License</h3>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_front">Front Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/driving-license-front.jpg" alt="Driving License - Front">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_back">Back Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/driving-license-back.jpg" alt="Driving License - Back">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emirates ID -->
+            <div class="doc-group">
+                <div class="doc-group-header">
+                    <div class="doc-group-icon"><i class="fas fa-address-card"></i></div>
+                    <h3 data-i18n="doc_emirates_id">Emirates ID</h3>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_front">Front Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/emirates-id-front.jpg" alt="Emirates ID - Front">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_back">Back Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/emirates-id-back.jpg" alt="Emirates ID - Back">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vehicle License -->
+            <div class="doc-group">
+                <div class="doc-group-header">
+                    <div class="doc-group-icon"><i class="fas fa-truck"></i></div>
+                    <h3 data-i18n="doc_vehicle_license">Vehicle License</h3>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_front">Front Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/vehicle-license-front-one.jpg" alt="Vehicle License - Front">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_back">Back Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/vehicle-license-back-one.jpg" alt="Vehicle License - Back">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_front">Front Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/vehicle-license-front-two.jpg" alt="Vehicle License - Front">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="doc-card">
+                        <div class="doc-card-label" data-i18n="doc_back">Back Side</div>
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/vehicle-license-back-two.jpg" alt="Vehicle License - Back">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Residence Iqama -->
+            <div class="doc-group">
+                <div class="doc-group-header">
+                    <div class="doc-group-icon"><i class="fas fa-passport"></i></div>
+                    <h3 data-i18n="doc_iqama">Residence Iqama</h3>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/iqama.jpg" alt="Residence Iqama - Front">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Passport -->
+            <div class="doc-group">
+                <div class="doc-group-header">
+                    <div class="doc-group-icon"><i class="fas fa-id-badge"></i></div>
+                    <h3 data-i18n="doc_passport">Passport</h3>
+                </div>
+                <div class="doc-grid">
+                    <div class="doc-card">
+                        <div class="doc-card-image" onclick="openLightbox(this)">
+                            <img src="images/passport.jpg" alt="Passport - Front">
+                            <div class="doc-card-overlay">
+                                <i class="fas fa-search-plus"></i>
+                                <span data-i18n="doc_click_view">Click to view</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-truck"></i> <span data-i18n="nav_logo">Bashir Ahmad</span>
+                </div>
+                <p class="footer-text" data-i18n="footer_text">Professional Truck Driver &mdash; UAE &bull; Saudi Arabia &bull; Jordan &bull; Syria &bull; Kuwait &bull; Oman</p>
+                <div class="footer-socials">
+                    <a href="https://wa.me/971589479267" target="_blank" aria-label="WhatsApp UAE"><i class="fab fa-whatsapp"></i></a>
+                </div>
+                <p class="footer-copyright" data-i18n="footer_copyright">&copy; 2026 Bashir Ahmad. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/971589479267" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-float-tooltip" data-i18n="whatsapp_tooltip">Chat with me</span>
+    </a>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close">&times;</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="Document Preview">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
